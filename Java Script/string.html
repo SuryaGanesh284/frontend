@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let name="Welcome";
+        console.log("Given name: " + name);
+        console.log("char at 3rd position using at(): " + name.at(2));
+        console.log("char at 3rd position using charAt(): " + name.charAt(2));
+        console.log("char at 3rd position charcode using charCodeAt(): " + name.charCodeAt(2));
+
+        let x="   Hai   ";
+        console.log("givem x using trim():" + x.trim());
+
+        //string concatination
+        let fname = "Surya ";
+        let lname = "Ganesh ";
+        let surname = "Sabbella ";
+        //let fullname = surname + fname + lname;
+        //console.log("Full name: " + fullname);
+        //or
+        let fullname = surname.concat(fname).concat(lname);
+        console.log("Full name: " + fullname);
+
+        //to convert string to upper case
+        console.log("To upper case:" + name.toUpperCase());
+
+        //to convert string to lower case
+        console.log("To lower case: " + name.toLowerCase());
+
+        //string comparison
+        let a = new String("Hai");
+        let b = new String("Hai");
+        console.log("Comparison of a and b using == operator: " + (a == b)); //false
+        console.log("Comparison of a and b using ===operator: " + (a === b)); //f;ase
+
+        /*
+        Note: if we create string objects using new and then if we compare two strings which are
+            having same content, we will get false only.
+        */
+
+        let n = "Welcome";
+        let chars = n.split(""); //here parameter is called delimiter
+        console.log("First character in chars array: " + chars[3]);
+        for(i of chars){  //here i means elemnet of chars array
+            console.log(i + "  ")
+        }
+
+        //slice the string
+        let p = "This is a JavaScript Book";
+        console.log("slice: " + p.slice(10,20));
+        console.log("slice: " + p.slice(-11,-5));
+        console.log("Substring: " + p.substring(-10));
+    </script>
+</body>
+</html>
